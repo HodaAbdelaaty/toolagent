@@ -3,8 +3,9 @@
 ## Plan
 1. [ ] Skeleton, config, JSONL logger, first API call
    - [x] 1a. Scaffolding files (.gitignore, pyproject, .env.example, package stub)
-   - [ ] 1b. venv + install + git init + connect to GitHub
-   - [ ] 1c. config.py + logging_utils.py + first Claude call
+   - [x] 1b. venv + install + git init + connect to GitHub (pushed)
+   - [x] 1c. config.py + first Claude call (scripts/hello_claude.py) - works
+   - [ ] 1d. logging_utils.py (JSONL trace writer) + tests
 2. [ ] Agent loop + calculator tool
 3. [ ] file_tool + web_search
 4. [ ] sql_query (read-only user, parser, limits)
